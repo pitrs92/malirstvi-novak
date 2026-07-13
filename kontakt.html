@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="cs-CZ">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Kontaktujte Malířství Novák a požádejte o nezávaznou nabídku malířských a natěračských prací v Lanškrouně a okolí."
+    />
+    <link rel="icon" href="obrazky/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="styl.css" />
+    <title>Kontakt | Malířství Novák</title>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-content">
+        <a class="logo" href="index.html">Malířství Novák</a>
+
+        <nav class="main-nav" aria-label="Hlavní navigace">
+          <ul>
+            <li><a href="index.html">Domů</a></li>
+            <li><a href="sluzby.html">Služby</a></li>
+            <li><a href="galerie.html">Galerie</a></li>
+            <li><a href="cenik.html">Ceník</a></li>
+            <li><a href="o-nas.html">O nás</a></li>
+
+            <li>
+              <a class="active" href="kontakt.html" aria-current="page">
+                Kontakt
+              </a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <main>
+      <section class="subpage-hero">
+        <div class="container subpage-hero-content">
+          <p class="section-label">Ozvěte se nám</p>
+
+          <h1>Kontakt</h1>
+
+          <p>
+            Plánujete malování nebo renovaci interiéru? Kontaktujte nás
+            telefonicky, e-mailem nebo prostřednictvím připraveného formuláře.
+          </p>
+        </div>
+      </section>
+
+      <section class="contact-page-section">
+        <div class="container contact-layout">
+          <div class="contact-details">
+            <p class="section-label">Kontaktní údaje</p>
+
+            <h2>Domluvme si nezávaznou konzultaci</h2>
+
+            <p class="contact-intro">
+              Stručně nám popište plánované práce. Společně upřesníme rozsah
+              zakázky, vhodný termín a orientační cenu.
+            </p>
+
+            <address class="contact-list">
+              <article class="contact-card">
+                <span class="contact-icon" aria-hidden="true">T</span>
+
+                <div>
+                  <h3>Telefon</h3>
+
+                  <p>+420 123 456 789</p>
+                </div>
+              </article>
+
+              <article class="contact-card">
+                <span class="contact-icon" aria-hidden="true">@</span>
+
+                <div>
+                  <h3>E-mail</h3>
+
+                  <p>info@malirstvinovak.cz</p>
+                </div>
+              </article>
+
+              <article class="contact-card">
+                <span class="contact-icon" aria-hidden="true">M</span>
+
+                <div>
+                  <h3>Oblast působnosti</h3>
+
+                  <p>Lanškroun a okolí</p>
+                </div>
+              </article>
+            </address>
+
+            <div class="opening-hours">
+              <h3>Čas pro vyřizování poptávek</h3>
+
+              <div class="opening-hours-row">
+                <span>Pondělí–pátek</span>
+                <strong>8:00–18:00</strong>
+              </div>
+
+              <div class="opening-hours-row">
+                <span>Sobota</span>
+                <strong>Po domluvě</strong>
+              </div>
+
+              <div class="opening-hours-row">
+                <span>Neděle</span>
+                <strong>Zavřeno</strong>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-form-wrapper">
+            <p class="section-label">Nezávazná poptávka</p>
+
+            <h2>Napište nám</h2>
+
+            <form class="contact-form">
+              <div class="form-row">
+                <div class="form-field">
+                  <label for="name">Jméno a příjmení</label>
+
+                  <input
+                    type="text"
+                    id="name"
+                    name="name"
+                    autocomplete="name"
+                    placeholder="Jan Novák"
+                  />
+                </div>
+
+                <div class="form-field">
+                  <label for="phone">Telefon</label>
+
+                  <input
+                    type="tel"
+                    id="phone"
+                    name="phone"
+                    autocomplete="tel"
+                    placeholder="+420 123 456 789"
+                  />
+                </div>
+              </div>
+
+              <div class="form-field">
+                <label for="email">E-mail</label>
+
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  autocomplete="email"
+                  placeholder="vas@email.cz"
+                />
+              </div>
+
+              <div class="form-field">
+                <label for="service">O jakou službu máte zájem?</label>
+
+                <select id="service" name="service">
+                  <option value="" selected disabled>Vyberte službu</option>
+                  <option value="malovani">Malování bytů a domů</option>
+                  <option value="firmy">Malování firemních prostor</option>
+                  <option value="opravy">Opravy a příprava stěn</option>
+                  <option value="tapetovani">Tapetování</option>
+                  <option value="natery">Nátěry dveří a zárubní</option>
+                  <option value="ostatni">Jiná služba</option>
+                </select>
+              </div>
+
+              <div class="form-field">
+                <label for="message">Popis plánované zakázky</label>
+
+                <textarea
+                  id="message"
+                  name="message"
+                  rows="7"
+                  placeholder="Napište nám například velikost prostoru, jeho současný stav a požadovaný termín."
+                ></textarea>
+              </div>
+
+              <label class="form-consent">
+                <input type="checkbox" name="consent" />
+
+                <span>
+                  Souhlasím se zpracováním uvedených údajů za účelem vyřízení
+                  poptávky.
+                </span>
+              </label>
+
+              <button class="button" type="button">Odeslat poptávku</button>
+
+              <p class="form-note">
+                Formulář je zatím ukázkový. Odesílání zpráv doplníme později
+                pomocí PHP.
+              </p>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="container footer-content">
+        <div class="footer-about">
+          <a class="footer-logo" href="index.html">Malířství Novák</a>
+
+          <p>
+            Malířské a natěračské práce pro byty, domy a firemní prostory v
+            Lanškrouně a okolí.
+          </p>
+        </div>
+
+        <nav class="footer-nav" aria-label="Navigace v patičce">
+          <h2>Rychlé odkazy</h2>
+
+          <ul>
+            <li><a href="sluzby.html">Služby</a></li>
+            <li><a href="galerie.html">Galerie</a></li>
+            <li><a href="cenik.html">Ceník</a></li>
+            <li><a href="o-nas.html">O nás</a></li>
+            <li><a href="kontakt.html">Kontakt</a></li>
+          </ul>
+        </nav>
+
+        <div class="footer-contact">
+          <h2>Kontakt</h2>
+
+          <address>
+            <p>+420 123 456 789</p>
+
+            <p>info@malirstvinovak.cz</p>
+
+            <p>Lanškroun a okolí</p>
+          </address>
+        </div>
+      </div>
+
+      <div class="container footer-bottom">
+        <p>&copy; 2026 Malířství Novák. Všechna práva vyhrazena.</p>
+        <p class="demo-notice">
+          Ukázkový web vytvořený pro účely portfolia. Uvedená firma a kontaktní
+          údaje jsou fiktivní.
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>
